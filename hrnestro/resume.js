@@ -76,27 +76,29 @@ function scoreResume(text, jd=""){
   return {score:Math.round(got/max*100),checks,hit,gap,words};
 }
 const SAMPLE_RESUME = `Riya Sharma
-Customer Support Executive
+Customer Support Trainee
 Kanpur, Uttar Pradesh
 98765 43210
 riya.sharma@example.com
 
 SUMMARY
-Commerce graduate with 1 year in customer support. Comfortable with voice and chat, MS Excel and daily reporting.
+12th pass student looking for a first job in customer support. Speaks Hindi and English, types well and uses MS Excel.
 
 SKILLS
-Customer support, call handling, chat support, MS Excel, data entry, Hindi, English
+Hindi, English, typing (30 words a minute), MS Excel, MS Word, customer handling
 
-EXPERIENCE
-Customer Support Associate, Sample Telecom Services, Lucknow (2025 to 2026)
-- Handled 60 calls a day on billing and recharge questions
-- Resolved most complaints on the first call
-- Prepared the daily call report in MS Excel
-- Trained 4 new joiners on the call script
+PROJECTS
+School annual function, Kanpur (2025)
+- Handled the help desk for 2 days and guided visitors
+- Managed the entry list of 200 guests in MS Excel
+- Created the duty chart for 12 student volunteers
 
 EDUCATION
-B.Com, CSJM University, Kanpur, 2025, 68%
-12th, UP Board, 2022, 74%`;
+12th, UP Board, Commerce, 2026, 72%
+10th, UP Board, 2024, 70%
+
+CERTIFICATES
+Basic computer course, 3 months, 2026`;
 const SAMPLE_JD = `Customer Support Executive, Noida. Voice process. Graduates can apply. You will do call handling, complaint resolution and chat support, and update every case in the CRM. Good communication skills in Hindi and English, typing and MS Excel needed. Sales experience is a plus.`;
 let _libs = {};
 const lib = src => _libs[src] ??= new Promise((ok,no)=>{const s=document.createElement("script");s.src=src;s.onload=ok;s.onerror=()=>{delete _libs[src];no(new Error("Could not load the file reader. Check your internet, or paste the text."))};document.head.append(s)});
