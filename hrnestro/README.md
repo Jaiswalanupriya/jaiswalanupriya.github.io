@@ -41,6 +41,8 @@ Free GitHub account par Pages ke liye repository **Public** honi chahiye.
 | `price`, `careerPrice` | 99 aur 199 |
 | `phones`, `email` | Website par dikhne wali jaankari |
 | `whatsapp` | `91` + number, bina `+` ya space ke. Khaali ho to WhatsApp button nahi dikhega |
+| `leadUrl` | Lead sheet ka web app link, jo `/exec` par khatam hota hai. Khaali ho to forms email se aate hain |
+| `leadKey` | Isse na badlein. Yeh Apps Script ke `SITE_KEY` jaisa hona chahiye |
 | `upiId` | Khaali rakhein. Payment QR aap enquiry ke baad khud bhejti hain |
 
 ## Nayi job daalna
@@ -57,7 +59,7 @@ Payment cards, UPI QR, customers ke resume, Resume Maker, Job Maker, password.
 
 ## Dhyan rakhein
 
-- Orders aur applications email se aate hain (ya WhatsApp se, agar chalu ho). Website koi data store nahi karti.
+- `leadUrl` bhara ho to har form Google lead sheet mein aata hai aur resume file Google Drive mein. Khaali ho to email se.
 - Payment apne bank ya UPI app mein dekhkar hi kaam shuru karein.
 - `companies.js` ke numbers har mahine check karein.
 - "Login with LinkedIn" ke liye server chahiye. Abhi candidate apna profile link deta hai.
