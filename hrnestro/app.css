@@ -20,3 +20,4 @@ details{border-top:1px solid var(--line)}summary{cursor:pointer;font-weight:600;
 button.tag.add{background:#fff;color:#3b639b;font:600 14.5px/1.4 "Open Sans",Arial,sans-serif;min-height:40px;padding:6px 12px;border-color:#8d99a8;border-radius:99px;cursor:pointer}button.tag.add:hover{background:var(--pale)}
 #view{background:#fff}.busy{opacity:.5;pointer-events:none}
 @media(max-width:760px){.two,.f2{grid-template-columns:minmax(0,1fr)}.two{gap:30px}header .w{min-height:70px}.tabs{gap:22px}}
+.qr{width:min(250px,100%);border:1px solid var(--line);border-radius:12px;margin-bottom:16px;background:#fff}.qr svg{display:block;width:100%;height:auto}.shot{display:block;max-width:min(320px,100%);max-height:520px;border:1px solid var(--line);border-radius:10px;margin-bottom:14px}
