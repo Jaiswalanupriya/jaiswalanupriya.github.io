@@ -51,11 +51,7 @@ Free GitHub account par Pages ke liye repository **Public** honi chahiye.
 
 ## Nayi job daalna
 
-1. Apne computer par `HRnestro Job Maker.html` kholein.
-2. Pehle se asli jobs hain to purani `jobs.js` chunein, phir nayi job bharein.
-3. **Download jobs.js** dabayein aur file GitHub par purani ki jagah upload karein.
-
-Pehli asli job dalte hi dono sample jobs hat jaati hain.
+Google Sheet ke **Jobs** tab mein ek row bharein aur Status **Open** karein. Job kuchh minute mein website par aa jaati hai. **Closed** karte hi hat jaati hai. Koi job Open na ho to Job portal website se chhup jaata hai.
 
 ## GitHub par kabhi na daalein
 
