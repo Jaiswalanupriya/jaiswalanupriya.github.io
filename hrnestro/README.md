@@ -31,6 +31,7 @@ Free GitHub account par Pages ke liye repository **Public** honi chahiye.
 | `student.html` | Student login: meetings, files, LinkedIn, interview questions |
 | `admin.html` | Aapka work portal: orders, resume, PDF, Google Meet. Password se khulta hai |
 | `app.js`, `app.css`, `jspdf.min.js` | Dono portals ka code |
+| `interview.html`, `interview.js`, `questions.js` | Free interview practice, sabke liye |
 | `portal.html` | Job portal ka seedha link |
 | `*.mp4` | Videos. `-hi` wale Hindi mein hain |
 | `*.jpg`, `*.png` | Logo, photo aur video covers |
