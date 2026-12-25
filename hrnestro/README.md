@@ -40,7 +40,7 @@ Free GitHub account par Pages ke liye repository **Public** honi chahiye.
 |---|---|
 | `price`, `careerPrice` | 99 aur 199 |
 | `phones`, `email` | Website par dikhne wali jaankari |
-| `whatsapp` | `91` + number, bina `+` ya space ke. Khaali ho to WhatsApp button nahi dikhega |
+| `whatsapp` | `91` + number, bina `+` ya space ke. Abhi 919250227949 laga hai. Khaali karne par WhatsApp button hat jaate hain |
 | `leadUrl` | Lead sheet ka web app link, jo `/exec` par khatam hota hai. Khaali ho to forms email se aate hain |
 | `leadKey` | Isse na badlein. Yeh Apps Script ke `SITE_KEY` jaisa hona chahiye |
 | `upiId` | Khaali rakhein. Payment QR aap enquiry ke baad khud bhejti hain |
