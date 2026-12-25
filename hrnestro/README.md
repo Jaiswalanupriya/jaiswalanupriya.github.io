@@ -51,7 +51,7 @@ Free GitHub account par Pages ke liye repository **Public** honi chahiye.
 
 ## Nayi job daalna
 
-Google Sheet ke **Jobs** tab mein ek row bharein aur Status **Open** karein. Job kuchh minute mein website par aa jaati hai. **Closed** karte hi hat jaati hai. Koi job Open na ho to Job portal website se chhup jaata hai.
+Google Sheet ke **Jobs** tab mein ek row bharein: Work type (On-site, Remote, Hybrid, Field work), Job type, timing, kaam, skills aur benefits. Ek cell mein har point nayi line par likhein (Mac: Option + Enter). Phir Status **Open** karein. Job kuchh minute mein website par aa jaati hai. **Closed** karte hi hat jaati hai. Koi job Open na ho to Job portal website se chhup jaata hai.
 
 ## GitHub par kabhi na daalein
 
