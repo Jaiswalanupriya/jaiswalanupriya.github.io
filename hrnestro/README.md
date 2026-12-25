@@ -1,0 +1,63 @@
+# HRnestro Solution
+
+Website and job portal of HRnestro Solution, an HR consultancy in Kanpur.
+
+- **Job seekers:** Resume Pack ₹99 (ATS check, resume writing, free LinkedIn optimisation) and Career Pack ₹199 (1-to-1 counselling, interview preparation)
+- **Job portal:** openings, saved profile, apply, LinkedIn check, application tracker
+- **Employers and recruiters:** bulk CV and candidate requests
+- **Films:** four explainer videos in English and Hindi
+
+Plain HTML, CSS and JavaScript. There is nothing to install and no server is needed.
+
+## GitHub par live kaise karein
+
+1. ZIP ko extract karein.
+2. github.com par **New repository** banayein. Naam `hrnestro`, type **Public**.
+3. **Add file > Upload files** dabayein. Extract kiye folder ke **andar ki saari files** select karke daalein, folder ko nahi. Phir **Commit changes**.
+4. **Settings > Pages** kholein. Source: **Deploy from a branch**. Branch: `main`, folder: `/ (root)`. **Save** dabayein.
+5. Kuch minute baad website yahan khulegi: `https://YOUR-USERNAME.github.io/hrnestro/`
+
+Free GitHub account par Pages ke liye repository **Public** honi chahiye.
+
+## Files
+
+| File | Kaam |
+|---|---|
+| `index.html` | Poori website |
+| `config.js` | Price, phone, email aur WhatsApp. Badlav yahin karein |
+| `jobs.js` | Aapki job openings |
+| `companies.js` | Badi companies ki list, source aur date ke saath |
+| `resume.js` | Resume padhna aur key words milana |
+| `portal.html` | Job portal ka seedha link |
+| `*.mp4` | Videos. `-hi` wale Hindi mein hain |
+| `*.jpg`, `*.png` | Logo, photo aur video covers |
+
+## Price, phone ya WhatsApp badalna
+
+`config.js` GitHub par kholein, pencil icon dabayein, value badlein, **Commit changes** karein.
+
+| Setting | Kya likhna hai |
+|---|---|
+| `price`, `careerPrice` | 99 aur 199 |
+| `phones`, `email` | Website par dikhne wali jaankari |
+| `whatsapp` | `91` + number, bina `+` ya space ke. Khaali ho to WhatsApp button nahi dikhega |
+| `upiId` | Khaali rakhein. Payment QR aap enquiry ke baad khud bhejti hain |
+
+## Nayi job daalna
+
+1. Apne computer par `HRnestro Job Maker.html` kholein.
+2. Pehle se asli jobs hain to purani `jobs.js` chunein, phir nayi job bharein.
+3. **Download jobs.js** dabayein aur file GitHub par purani ki jagah upload karein.
+
+Pehli asli job dalte hi dono sample jobs hat jaati hain.
+
+## GitHub par kabhi na daalein
+
+Payment cards, UPI QR, customers ke resume, Resume Maker, Job Maker, password.
+
+## Dhyan rakhein
+
+- Orders aur applications email se aate hain (ya WhatsApp se, agar chalu ho). Website koi data store nahi karti.
+- Payment apne bank ya UPI app mein dekhkar hi kaam shuru karein.
+- `companies.js` ke numbers har mahine check karein.
+- "Login with LinkedIn" ke liye server chahiye. Abhi candidate apna profile link deta hai.
