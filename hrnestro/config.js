@@ -8,5 +8,8 @@ const CONFIG = {
   upiId: "",      // Keep empty: you send the payment QR yourself after the enquiry
   leadUrl: "",    // Lead sheet web app link, ends with /exec. Empty = forms go by email
   leadKey: "hrnestro-2026",
+  founder: { name: "", photo: "", about: "" }, // Shows on Home once name is filled. photo = file name, e.g. "founder.jpg"
+  udyam: "",      // Udyam (MSME) registration number. Shows only when filled
+  reviews: [],    // Only real reviews, with permission: { name: "Name, City", text: "..." }
   upiName: "HRnestro Solution"
 };
